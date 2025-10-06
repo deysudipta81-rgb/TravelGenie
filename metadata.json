@@ -1,0 +1,7 @@
+{
+  "name": "Copy of TravelGenie",
+  "description": "An AI-powered travel assistant to help families plan safe, comfortable, and budget-friendly trips. TravelGenie provides tailored travel options, itineraries, and recommendations without handling bookings.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
